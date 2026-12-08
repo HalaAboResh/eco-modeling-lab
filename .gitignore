@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+backend/data/
+backend/vector_db/
+*.pdf
+.env
+.env.*
+*.pem
+*.key
+.vscode/
+.DS_Store
+Thumbs.db
+*.log

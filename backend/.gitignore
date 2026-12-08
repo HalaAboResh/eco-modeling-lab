@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+data/
+vector_db/
+*.pdf
+.env
+.env.*
+*.log
